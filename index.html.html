@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Barbearia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body><header class="topo">
+    <h1>Pndocorte</h1>
+
+    <a class="btn-whatsapp" href="https://wa.me/559884297877" target="_blank">
+        📲 Agendar pelo WhatsApp
+    </a>
+</header>
+
+<header>
+    <h1>Barbearia do Pndocorte</h1>
+    <p>“Não é só cabelo… é postura, é presença, é respeito.”</p>
+</header>
+
+<section class="precos">
+    <h2>Tabela de Preços</h2>
+    <img src="imagem/tabela2.png" class="foto" onclick="abrirImagem(this.src)"
+</section>
+
+
+<section>
+    <h2>Nossos Cortes</h2>
+
+    <div class="galeria">
+        <img src="imagem/fotos.png.png" class="foto" onclick="abrirImagem(this.src)"
+        <img src="imagem/cortes1.png" class="foto" onclick="abrirImagem(this.src)"
+        <img src="imagem/fotos2.png.png" class="foto" onclick="abrirImagem(this.src)">
+        <img src="imagem/fotos3.png.png" class="foto" onclick="abrirImagem(this.src)">
+        <img src="imagem/fotos7.jpeg.jpeg" class="foto" onclick="abrirImagem(this.src)">
+        <img src="imagem/fotos6.jpeg.jpeg" class="foto" onclick="abrirImagem(this.src)">
+        <img src="imagem/fotos5.jpeg.jpeg" class="foto" onclick="abrirImagem(this.src)">
+        <img src="imagem/fotos4.jpeg.jpeg" class="foto" onclick="abrirImagem(this.src)">
+    </div>
+</section>
+</div>
+    
+    
+</div>
+
+    
+
+</section>
+
+<section class="whatsapp">
+    <h2>Agende seu horário</h2>
+
+    <a href="https://wa.me/559884297877" target="_blank">
+        CHAMAR NO WHATSAPP
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Barbearia - Todos os direitos reservados</p>
+
+</body>
+</html>
+<div id="lightbox" onclick="fecharImagem()">
+    <span class="fechar">&times;</span>
+    <img id="imagem-grande">
+</div>
+
+<script>
+function abrirImagem(src) {
+    document.getElementById("lightbox").style.display = "flex";
+    document.getElementById("imagem-grande").src = src;
+}
+
+function fecharImagem() {
+    document.getElementById("lightbox").style.display = "none";
+}
+</script>
